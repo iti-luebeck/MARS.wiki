@@ -1,0 +1,2 @@
+![](https://github.com/iti-luebeck/MARS/blob/NBP8/Documentation/Class%20Diagrams/img/arch.png)
+MARS uses the NetBeans Platform 8.0 for the GUI. Underneath is the main MARS part MARSCore. MARSCore depends on the JMonkeyEngine and the Bullet Physics Library. To communicate with the outer world MARSCore is uses the communication interface. Currently supported are a raw TCP/IP connection and ROS through ROSJava.
