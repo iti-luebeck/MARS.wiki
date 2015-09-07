@@ -1,0 +1,1 @@
+Download the installer and double click on it. After installation start MARS over its icon. Alternatively unzip the zipped distribution to a folder of your choice.
