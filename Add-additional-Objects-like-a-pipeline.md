@@ -1,0 +1,1 @@
+Currently this is only possible through the config files (.xml) and/or own plugins. An "Add Simobject" function is planned.
