@@ -7,7 +7,7 @@ Here are some informations about the module structure of MARS. Non-listed module
 | MARSCore.config | mars default/example config files|
 | AUVTree| nbp tree with properties |
 | AUVEditor| an editor for creating/alternating auvs, especially sensor position |
-| SwarmSimulation| boids fish swarm simulation |
+| FishSim| boids fish swarm simulation |
 | TestModule_*| some test modules for programmers|
 | WaterEffects| improved water effects |
 | VegetationSystem| underwater grass |
