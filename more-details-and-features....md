@@ -8,7 +8,7 @@
 ## What do you need to run MARS?
 * A not to shabby GPU (something like a NVidia GeForce 8600 should be ok for simple stuff). ATI/AMD and Nvidia GPU are the best choices. INTEL GPU should be avoided.
 * Up-To-Date graphics driver. See NVidia or AMD . Please don't use obscure open-source Linux drivers.
-* Java 7 (use the official Oracle JDK not OpenJDK)
+* Java 8 (use the official Oracle JDK not OpenJDK if possible)
 * MARS runs on Windows(32/64), Linux(32/64) and should be running on Mac also. Tested on Windows7,XP and Ubuntu 11.4.
 
 ## What computer do i need to run MARS?
