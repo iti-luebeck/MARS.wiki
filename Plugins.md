@@ -5,36 +5,36 @@ So you want to write some extra code for MARS? You want to add a specific new AU
 This is what you gonna need:
 
 * MARS installed
-* NetBeans 8.0 with JAVA 7.
+* NetBeans 8.0 with JAVA 8.
 
 ## First Steps
 
 So lets start. MARS uses the NetBeans Platform and its Module/Plugin feature. And since MARS offers a public API you can write your own plugins! You just install MARS and NetBeans 8.0 and you create a new module under NetBeans and select MARS as new platform. So here's a more detailed plan:
 
 First you create a new project under NetBeans:
-![](https://github.com/iti-luebeck/MARS/blob/master/Documentation/Plugins/img/prog_1.jpg)
+![](https://github.com/iti-luebeck/MARS/blob/NBP8/Documentation/Plugins/img/prog_1.jpg)
 
 Select NetBeans Modules (1.) and then Module (2.):
-![](https://github.com/iti-luebeck/MARS/blob/master/Documentation/Plugins/img/prog_2.jpg)
+![](https://github.com/iti-luebeck/MARS/blob/NBP8/Documentation/Plugins/img/prog_2.jpg)
 
 Give your module a name (1.). Select standalone module (2.). Then go into the platform management (3.):
-![](https://github.com/iti-luebeck/MARS/blob/master/Documentation/Plugins/img/prog_3.jpg)
+![](https://github.com/iti-luebeck/MARS/blob/NBP8/Documentation/Plugins/img/prog_3.jpg)
 
 Add a new platform (1.):
-![](https://github.com/iti-luebeck/MARS/blob/master/Documentation/Plugins/img/prog_4.jpg)
+![](https://github.com/iti-luebeck/MARS/blob/NBP8/Documentation/Plugins/img/prog_4.jpg)
 
 Search for you installation directory of MARS and select it (1.). Go to next (2.). Don't forget to chose the MARS platform when you go back:
-![](https://github.com/iti-luebeck/MARS/blob/master/Documentation/Plugins/img/prog_5.jpg)
+![](https://github.com/iti-luebeck/MARS/blob/NBP8/Documentation/Plugins/img/prog_5.jpg)
 
 Chose a code name base (1.) and finish him! (2.). Your module/plugin will be created:
 IMPORTANT: When you want to use the MARS libs you have to choose "mars.(yourname)" as your codebase!
-![](https://github.com/iti-luebeck/MARS/blob/master/Documentation/Plugins/img/prog_6.jpg)
+![](https://github.com/iti-luebeck/MARS/blob/NBP8/Documentation/Plugins/img/prog_6.jpg)
 
 You now to set up the libs for your module. In the project tree select your module (1.) and go into the lib folder (2.). Then right click on it and add dependencys (3.):
-![](https://github.com/iti-luebeck/MARS/blob/master/Documentation/Plugins/img/prog_7.jpg)
+![](https://github.com/iti-luebeck/MARS/blob/NBP8/Documentation/Plugins/img/prog_7.jpg)
 
 Now search for the following libs (MARSCore,jMonkeyCore,Lookup API) (filter field:) and add them to your project (ok):
-![](https://github.com/iti-luebeck/MARS/blob/master/Documentation/Plugins/img/prog_8.jpg)
+![](https://github.com/iti-luebeck/MARS/blob/NBP8/Documentation/Plugins/img/prog_8.jpg)
 
 You have now successfully created you first own plugin for MARS. In the moment its doing nothing. But in the next tutorials you gonna add some life to it.
 
@@ -53,13 +53,13 @@ NewActuator
 ## Deploying your module/plugin
 
 First your module must compile. After that you create a NBM file. Just right click on your module (1.) and then create it (2.). You can find the NBM file in the build folder of you module:
-![](https://github.com/iti-luebeck/MARS/blob/master/Documentation/Plugins/img/deploy_1.jpg)
+![](https://github.com/iti-luebeck/MARS/blob/NBP8/Documentation/Plugins/img/deploy_1.jpg)
 
 Your module is now ready to be installed into MARS. Start MARS and go into the Tools Menu (1.). Select Plugins (2.):
-![](https://github.com/iti-luebeck/MARS/blob/master/Documentation/Plugins/img/deploy_2.jpg)
+![](https://github.com/iti-luebeck/MARS/blob/NBP8/Documentation/Plugins/img/deploy_2.jpg)
 
 Then go to the Download tab(1.) and add you NBM file(2.). A Restart of MARS is recommended and so the settings in the modules properties for forcing it:
-![](https://github.com/iti-luebeck/MARS/blob/master/Documentation/Plugins/img/deploy_3.jpg)
+![](https://github.com/iti-luebeck/MARS/blob/NBP8/Documentation/Plugins/img/deploy_3.jpg)
 
 You have now successfully installed your module/plugin into MARS. Just give your NBM file other users for usage.
 
@@ -69,7 +69,7 @@ If you want to run your module directly from NetBeans (without installing it int
 If you do not disable them you will encounter [[Assertion Problems]].
 
 To disable assertions for you module select your module first (1.). Then open the "Project Properties" (2.). Add a new line "run.args.extra=-J-da" (3.).
-![](https://github.com/iti-luebeck/MARS/blob/master/Documentation/Plugins/img/assert.jpg)
+![](https://github.com/iti-luebeck/MARS/blob/NBP8/Documentation/Plugins/img/assert.jpg)
 
 ## Add extra files to your module
 
