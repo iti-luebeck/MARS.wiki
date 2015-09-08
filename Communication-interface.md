@@ -1,5 +1,8 @@
 # Write own communication interface
 
+[[New Way]]
+[[Deprecated Way]]
+
 To write an own communication interface you have to extend the MARSClient.java interface.
 
 MARS will "lookup" for all MARSClients and instantiate them.
