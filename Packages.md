@@ -15,23 +15,22 @@ Here are some informations about the package structure of the mars core.
 | mars.annontations | ? |
 | mars.auv| ? |
 | mars.auv.example| ? |
+| mars.communication| communication with mars from outside (TCP and ROSJava) |
 | mars.control| jme node controls |
 | mars.core| GUI (NBP) |
 | mars.core.docs| GUI Help stuff |
-| mars.events| ? |
+| mars.energy| energy harvesting system |
+| mars.events| all the internal mars events |
 | mars.filter| ? |
 | mars.geodesy| GPS Helper |
 | mars.gui.* | additional non NBP gui stuff |
 | mars.hardware| some stored information on real hardware, e.g. Imagenex Sonar |
-| mars.misc| ? |
-| mars.object| ? |
+| mars.misc| the rest that does not fit anywhere else |
+| mars.object| the base for all mars objects like auvs |
 | mars.resources| ? |
-| mars.ros| ? |
 | mars.sensors| "seeing" your environment  |
 | mars.sensors.sonar| Sonar stuff |
-| mars.server| ? |
-| mars.server.ros| ? |
-| mars.simobjects| ? |
+| mars.simobjects| all objects that are not auvs |
 | mars.states| all major mars states (jme) |
 | mars.waves| projected waves water grid |
 | mars.xml| mainly jaxb |
